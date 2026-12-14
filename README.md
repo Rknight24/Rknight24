@@ -1,8 +1,6 @@
-# Raleigh Knight
+I’m Raleigh Knight, founder of Suni Technologies. I’m building Numu, a contextual language-learning product starting with Mexican Spanish.
 
-I’m building Numu and the development systems behind it through Suni Technologies.
-
-Numu is a mobile Spanish communication and learning product, starting with Mexican Spanish. I’m developing its MVP around a practical goal: help someone communicate in a real situation and return to that experience to learn.
+I’m developing the mobile MVP to help people find the words they need in a real conversation and practice them later.
 
 Alongside Numu, I’m building Project OS to keep product decisions, implementation work, and verification connected across AI-assisted development.
 
